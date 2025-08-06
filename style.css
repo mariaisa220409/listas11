@@ -1,0 +1,45 @@
+*{
+    body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+
+    }
+    
+    hearder {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+    }
+  
+
+    main {
+      padding: 30px;  
+    }
+    
+    h2{
+        color: #d63384;
+    }
+
+    ol{
+        background-color: #ffe6f2;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    ul{
+        background-color: #f0e6ff;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    li{
+        margin: 8px 0;
+    }
+
+}
